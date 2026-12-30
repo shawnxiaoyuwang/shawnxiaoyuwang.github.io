@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "Xiaoyu (Shawn) Wang"
+title                    : "Xiaoyu Wang"
 title_separator          : "-"
 name                     : &name "Xiaoyu Wang"
-description              : &description "personal description"
+description              : &description "Xiaoyu Wang, Applied Scientist at Amazon. Research in federated learning, multimodal learning, and recommender systems."
 url                      : https://shawnxiaoyuwang.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "shawnxiaoyuwang/shawnxiaoyuwang.github.io"
@@ -23,13 +23,13 @@ repository               : "shawnxiaoyuwang/shawnxiaoyuwang.github.io"
 author:
   # Biographic information
   avatar           : "githubwebsite.png"
-  name             : "Xiaoyu (Shawn) Wang"
+  name             : "Xiaoyu Wang"
   pronouns         : # example: "she/her"  
-  bio              : "ECE Ph.D. student at NYU"
-  location         : "Brookyn, NY"
-  employer         : "New York University"
+  bio              : "Applied Scientist"
+  location         : "San Francisco Bay Area"
+  employer         : "Amazon"
   uri              : # URL
-  email            : "shawnwangee@gmail.com" 
+  email            : # Contact shown as text on the homepage
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
